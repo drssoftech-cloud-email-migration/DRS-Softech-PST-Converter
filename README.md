@@ -1,6 +1,6 @@
 # DRS Softech PST File Converter
 
-DRS Softech PST File Converter is a utility for converting Microsoft Outlook PST files into multiple file formats and migrating mailbox data to different email platforms. It supports PST conversion to MBOX, EML, MSG, PDF, CSV, DOCX, JSON, ICS, VCF, Markdown, PNG, and other supported formats.
+DRS Softech PST File Converter is  a utility for converting Microsoft Outlook PST files into multiple file formats and migrating mailbox data to different email platforms. It supports PST conversion to MBOX, EML, MSG, PDF, CSV, DOCX, JSON, ICS, VCF, Markdown, PNG, and other supported formats.
 
 The software provides options for batch conversion, selective mailbox export, email preview, duplicate removal, and advanced filtering. It supports both ANSI and Unicode PST files and does not require Microsoft Outlook to be installed for PST conversion.
 
